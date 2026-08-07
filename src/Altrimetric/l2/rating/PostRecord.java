@@ -12,7 +12,7 @@ public class PostRecord {
     }
 
     private static void addPost() {
-       // Map<String,Integer>ratingListpostMap=new HashMap<>();
+
         Map<String , List<Integer>>postMap= new HashMap<>();
 
         insertRating(postMap,"POST_A",5);
